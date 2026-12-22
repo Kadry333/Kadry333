@@ -1,6 +1,6 @@
 # Kareem Kadry
 
-Backend software engineer. I build APIs and server-side systems in PHP and Laravel, Node.js and Express, and Python and Django, on MySQL and MongoDB, with Docker and Git in the workflow. ITI open-source track graduate, and I have built the front ends of my projects in React and Vue.
+Backend Software Engineer specializing in building robust, scalable APIs and backend systems using Laravel, Node.js, and Django. Experienced with database design, system architecture, and AI integration. ITI Open-Source Applications Development graduate, with full-stack experience using React and Vue.
 
 ## Projects
 
